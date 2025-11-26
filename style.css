@@ -1,0 +1,107 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+  
+}
+html{
+    font-size: 16px;
+}
+body{
+    background-color:  hsl(30, 54%, 90%);
+    font-family: 'outfit', sans-serif;
+    line-height: 1.6;
+    color: hsl(24, 5%, 18%);
+}
+.main{
+    width: 100%;
+    max-width: 720px;
+    background-color: white;
+    margin: 40px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    padding: 24px;
+}
+.title{
+    color: hsl(24, 5%, 18%);
+}
+/* image design */
+img{
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 12px;
+}
+/* Typography */
+h1,h2,h3{
+    font-family: 'Young Serif', sans-serif;
+    color: hsla(14, 45%, 36%, 1.00);
+}
+p{
+    margin: 12px 0;
+}
+/*Preperation box*/
+.prep{
+    background-color: hsl(330, 100%, 98%);
+    padding: 16px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+.prep h4{
+    color: hsl(332, 51%, 32%);
+    margin-bottom: 8px;
+}
+.prep li::marker{
+    color:hsl(332, 51%, 32%);;
+}
+/* List */
+ul,ol{
+    margin: 12px 0 12px 24px
+}
+li{
+    margin-bottom: 8px;
+    padding: 5px;
+}
+li::marker{
+     color: hsla(14, 45%, 36%, 1.00);
+     font-weight: bold;
+}
+hr{
+    color: hsl(30, 10%, 34%);
+
+
+}
+/*table*/
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+
+}
+th, td{
+    padding: 8px 0;
+    text-align: left;
+    border-bottom: 1px solid hsl(30, 10%, 34%)
+
+}
+td:last-child{
+    color: hsla(14, 45%, 36%, 1.00);
+    font-weight: 700;
+}
+/*Attribution*/
+.attribution{
+    text-align: center;
+    font-size: 0.9rem;
+    color: hsl(30, 10%, 34%);
+    margin-top: none;
+
+}
+.attribution a{
+    color: hsla(14, 45%, 36%, 1.00);
+    text-decoration: none;
+}
+
+
+
+
+
